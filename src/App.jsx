@@ -1,7 +1,7 @@
 import { useEffect, useState, createContext } from "react";
 import CompanyList from "./components/CompanyList";
 import Filters from "./components/Filters";
-import companiesData from "./data/companies.json";
+import companiesData from "./data/Companies.json";
 
 export const FilterContext = createContext();
 
