@@ -1,0 +1,19 @@
+@import "tailwindcss";
+/* Small helpers */
+.loading-dots::after {
+  content: " . . .";
+  animation: blink 1.2s steps(3, end) infinite;
+  display: inline-block;
+  margin-left: 6px;
+}
+
+@keyframes blink {
+  0%,
+  40% {
+    opacity: 0;
+  }
+  60%,
+  100% {
+    opacity: 1;
+  }
+}

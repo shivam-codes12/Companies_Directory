@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Aarohi Labs",
+    "industry": "Biotechnology",
+    "location": "Bengaluru, KA",
+    "size": "51-200",
+    "founded": 2016,
+    "website": "https://aarohilabs.example",
+    "description": "Biotech research and diagnostics."
+  },
+  {
+    "id": 2,
+    "name": "BlueWave Solutions",
+    "industry": "Software",
+    "location": "Pune, MH",
+    "size": "11-50",
+    "founded": 2019,
+    "website": "https://bluewave.example",
+    "description": "Cloud-native enterprise solutions."
+  },
+  {
+    "id": 3,
+    "name": "CrestFin",
+    "industry": "Fintech",
+    "location": "Mumbai, MH",
+    "size": "201-500",
+    "founded": 2014,
+    "website": "https://crestfin.example",
+    "description": "Payments and lending platform."
+  },
+  {
+    "id": 4,
+    "name": "DigiRiver",
+    "industry": "E-commerce",
+    "location": "Gurugram, HR",
+    "size": "501-1000",
+    "founded": 2012,
+    "website": "https://digiriver.example",
+    "description": "Online marketplace for niche goods."
+  },
+  {
+    "id": 5,
+    "name": "Ecolux",
+    "industry": "Sustainability",
+    "location": "Indore, MP",
+    "size": "1-10",
+    "founded": 2021,
+    "website": "https://ecolux.example",
+    "description": "Eco-friendly home products startup."
+  },
+  {
+    "id": 6,
+    "name": "FinSight Analytics",
+    "industry": "Analytics",
+    "location": "Bengaluru, KA",
+    "size": "51-200",
+    "founded": 2017,
+    "website": "https://finsight.example",
+    "description": "Data analytics for financial services."
+  },
+  {
+    "id": 7,
+    "name": "GigaCore Systems",
+    "industry": "Cloud",
+    "location": "Hyderabad, TS",
+    "size": "1001-5000",
+    "founded": 2008,
+    "website": "https://gigacore.example",
+    "description": "Cloud hosting and infrastructure services."
+  },
+  {
+    "id": 8,
+    "name": "Helios Education",
+    "industry": "Edtech",
+    "location": "Chennai, TN",
+    "size": "51-200",
+    "founded": 2015,
+    "website": "https://heliosedu.example",
+    "description": "Online learning for upskilling."
+  },
+  {
+    "id": 9,
+    "name": "Ivy Robotics",
+    "industry": "Robotics",
+    "location": "Pune, MH",
+    "size": "11-50",
+    "founded": 2018,
+    "website": "https://ivyrobotics.example",
+    "description": "Automation for small manufacturers."
+  },
+  {
+    "id": 10,
+    "name": "Jiva Foods",
+    "industry": "Food & Beverage",
+    "location": "Kolkata, WB",
+    "size": "201-500",
+    "founded": 2010,
+    "website": "https://jivafoods.example",
+    "description": "Organic food and distribution."
+  },
+  {
+    "id": 11,
+    "name": "KapiTech",
+    "industry": "Media",
+    "location": "Bengaluru, KA",
+    "size": "1-10",
+    "founded": 2022,
+    "website": "https://kapitech.example",
+    "description": "Short-form video and content studio."
+  },
+  {
+    "id": 12,
+    "name": "Lumen Healthcare",
+    "industry": "Healthcare",
+    "location": "Ahmedabad, GJ",
+    "size": "501-1000",
+    "founded": 2011,
+    "website": "https://lumenhealth.example",
+    "description": "Telehealth and diagnostics."
+  },
+  {
+    "id": 13,
+    "name": "Mosaic Design",
+    "industry": "Design",
+    "location": "Chandigarh, PB",
+    "size": "11-50",
+    "founded": 2016,
+    "website": "https://mosaicdesign.example",
+    "description": "Product and UX design consultancy."
+  },
+  {
+    "id": 14,
+    "name": "Nexa Mobility",
+    "industry": "Automotive",
+    "location": "Pune, MH",
+    "size": "1001-5000",
+    "founded": 2006,
+    "website": "https://nexamobility.example",
+    "description": "Electric vehicle components."
+  },
+  {
+    "id": 15,
+    "name": "Orion Cyber",
+    "industry": "Security",
+    "location": "Bengaluru, KA",
+    "size": "201-500",
+    "founded": 2013,
+    "website": "https://orioncyber.example",
+    "description": "Enterprise security solutions."
+  },
+  {
+    "id": 16,
+    "name": "Pinnacle Retail",
+    "industry": "Retail",
+    "location": "New Delhi, DL",
+    "size": "501-1000",
+    "founded": 2009,
+    "website": "https://pinnacleretail.example",
+    "description": "Omnichannel retail operations."
+  },
+  {
+    "id": 17,
+    "name": "Quanta Labs",
+    "industry": "Semiconductor",
+    "location": "Bengaluru, KA",
+    "size": "51-200",
+    "founded": 2018,
+    "website": "https://quantalabs.example",
+    "description": "Chip design and testing."
+  },
+  {
+    "id": 18,
+    "name": "Rasa AI",
+    "industry": "AI",
+    "location": "Gurugram, HR",
+    "size": "51-200",
+    "founded": 2017,
+    "website": "https://rasaai.example",
+    "description": "Conversational AI and chatbots."
+  },
+  {
+    "id": 19,
+    "name": "Sapphire Logistics",
+    "industry": "Logistics",
+    "location": "Visakhapatnam, AP",
+    "size": "201-500",
+    "founded": 2012,
+    "website": "https://sapphirelogistics.example",
+    "description": "3PL and supply chain services."
+  },
+  {
+    "id": 20,
+    "name": "TeraEnergy",
+    "industry": "Energy",
+    "location": "Jaipur, RJ",
+    "size": "501-1000",
+    "founded": 2005,
+    "website": "https://teraenergy.example",
+    "description": "Renewable energy solutions."
+  },
+  {
+    "id": 21,
+    "name": "Uplift HR",
+    "industry": "HR Tech",
+    "location": "Bengaluru, KA",
+    "size": "11-50",
+    "founded": 2020,
+    "website": "https://uplifthr.example",
+    "description": "Recruitment workflow automation."
+  },
+  {
+    "id": 22,
+    "name": "Vivid Games Studio",
+    "industry": "Gaming",
+    "location": "Mumbai, MH",
+    "size": "51-200",
+    "founded": 2014,
+    "website": "https://vividgames.example",
+    "description": "Mobile and PC games development."
+  },
+  {
+    "id": 23,
+    "name": "WaveChem",
+    "industry": "Chemicals",
+    "location": "Surat, GJ",
+    "size": "201-500",
+    "founded": 2000,
+    "website": "https://wavechem.example",
+    "description": "Industrial chemicals manufacturing."
+  },
+  {
+    "id": 24,
+    "name": "Xeno Labs",
+    "industry": "Research",
+    "location": "Bengaluru, KA",
+    "size": "11-50",
+    "founded": 2019,
+    "website": "https://xenolabs.example",
+    "description": "R&D for advanced materials."
+  },
+  {
+    "id": 25,
+    "name": "Yatra Services",
+    "industry": "Travel",
+    "location": "Kochi, KL",
+    "size": "51-200",
+    "founded": 2011,
+    "website": "https://yatratravel.example",
+    "description": "B2B travel management."
+  },
+  {
+    "id": 26,
+    "name": "Zenith Media",
+    "industry": "Advertising",
+    "location": "Bengaluru, KA",
+    "size": "51-200",
+    "founded": 2013,
+    "website": "https://zenithmedia.example",
+    "description": "Digital marketing and AdTech."
+  },
+  {
+    "id": 27,
+    "name": "Axiom Health",
+    "industry": "Healthcare",
+    "location": "Mumbai, MH",
+    "size": "201-500",
+    "founded": 2007,
+    "website": "https://axiomhealth.example",
+    "description": "Diagnostics and health IT solutions."
+  },
+  {
+    "id": 28,
+    "name": "BrightFarm",
+    "industry": "AgriTech",
+    "location": "Indore, MP",
+    "size": "11-50",
+    "founded": 2019,
+    "website": "https://brightfarm.example",
+    "description": "Smart farming and IoT."
+  },
+  {
+    "id": 29,
+    "name": "CarbonEdge",
+    "industry": "Sustainability",
+    "location": "Pune, MH",
+    "size": "11-50",
+    "founded": 2020,
+    "website": "https://carbonedge.example",
+    "description": "Carbon accounting software."
+  },
+  {
+    "id": 30,
+    "name": "DeltaWorks",
+    "industry": "Manufacturing",
+    "location": "Faridabad, HR",
+    "size": "501-1000",
+    "founded": 1998,
+    "website": "https://deltaworks.example",
+    "description": "Industrial equipment manufacturing."
+  }
+]
